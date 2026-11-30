@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>귤 파는 아이돌 · BLINGONE 크리스마스 마켓</title>
+<meta name="description" content="12월 23~24일 성수 S팩토리 크리스마스 마켓, 블링원 귤가게 콘텐츠 기획">
+<meta property="og:title" content="귤 파는 아이돌 · BLINGONE 크리스마스 마켓">
+<meta property="og:description" content="12월 23~24일 성수 S팩토리, 블링원 귤가게 콘텐츠 기획">
+<meta property="og:image" content="https://brooksglobal.github.io/blingone-xmas-market/assets/booth.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{
+  --stage:#0E0C0D; --panel:#17141A; --line:#2B2630; --ink:#F2EEF0; --mute:#A69DA6; --pink:#F15D95;
+  --f-disp:"Antonio","Noto Sans KR",Impact,sans-serif;
+  --f-body:"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--stage);color:var(--ink);font:400 15.5px/1.75 var(--f-body);word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-right,0px)) 90px max(16px,env(safe-area-inset-left,0px))}
+.lbl{font:500 11.5px/1.4 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.lbl b{color:var(--pink);font-weight:500}
+h1{font:700 clamp(52px,11vw,110px)/.95 var(--f-disp);margin:14px 0 18px;letter-spacing:-.01em}
+h1 span{color:var(--pink)}
+h2{font:700 clamp(28px,5vw,40px)/1.1 var(--f-disp);margin:6px 0 16px;text-wrap:balance}
+h3{font:700 17px/1.4 var(--f-body);margin:22px 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:18px;max-width:58ch}
+section{border-top:1px solid var(--line);padding-top:34px;margin-top:48px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero img{width:100%;height:auto;display:block}
+@media (max-width:720px){.hero{grid-template-columns:1fr}}
+.player{background:var(--panel);border:1px solid var(--line);padding:14px 16px;margin:12px 0}
+.player .t{font:700 15px/1.4 var(--f-body);margin-bottom:6px}
+.player .t small{font:500 11px/1.4 var(--f-mono);color:var(--mute);letter-spacing:.08em;margin-left:6px}
+audio{width:100%;display:block}
+.feature{max-width:380px;margin:16px auto 6px}
+.feature video{width:100%;aspect-ratio:9/16;display:block;background:var(--panel);border:1px solid var(--line)}
+.moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 6px}
+@media (max-width:620px){.moves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.moves figure{margin:0;min-width:0}
+.moves video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--panel);border:1px solid var(--line)}
+.cue{font:700 26px/1 var(--f-disp);color:var(--pink);margin:8px 0 2px}
+.moves figcaption{font-size:13.5px;line-height:1.5}
+.note{color:var(--mute);font-size:13.5px}
+.tw{overflow-x:auto;margin:10px 0 14px}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:500 11px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+td.k{color:var(--pink);font-weight:700;white-space:nowrap}
+ul,ol{padding-left:20px;margin:6px 0 12px}
+li{margin-bottom:7px}
+.call{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--pink);padding:20px 22px 8px;margin-top:18px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px;margin-top:10px}
+.why div{min-width:0}
+.why .n{font:700 28px/1.1 var(--f-disp);color:var(--pink)}
+.step{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px dashed var(--line)}
+.step:last-child{border-bottom:0}
+.step .k{font:700 40px/1 var(--f-disp)}
+.step .k small{display:block;font:500 11px/1.5 var(--f-mono);letter-spacing:.1em;color:var(--mute);margin-top:8px}
+.step h3{margin-top:0}
+@media (max-width:560px){.step{grid-template-columns:1fr;gap:6px}.step .k{font-size:32px}}
+.todo li::marker{color:var(--pink)}
+.ideas{display:grid;gap:14px;margin-top:10px}
+.idea{background:var(--panel);border:1px solid var(--line);padding:16px 18px}
+.idea h3{margin:0 0 6px}
+.idea img{width:100%;display:block;border:1px solid var(--line);margin:8px 0 10px}.idea p{margin:0}
+.tag{display:inline-block;font:500 10.5px/1 var(--f-mono);letter-spacing:.08em;border:1px solid var(--pink);color:var(--pink);padding:4px 6px;margin-right:6px;vertical-align:2px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:12px 0 16px}
+.facts div{background:var(--stage);padding:14px}
+.facts .v{font:700 28px/1.1 var(--f-disp)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 8px}
+.plans.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:760px){.plans,.plans.two{grid-template-columns:1fr}}
+.plan{background:var(--panel);border:1px solid var(--line);padding:16px 18px;min-width:0}
+.plan .pk{font:700 44px/1 var(--f-disp);color:var(--pink)}
+.plan h3{margin:8px 0 6px}.plan p{font-size:14.5px;margin:0 0 8px}
+.plan dl{margin:10px 0 0;font-size:13.5px;line-height:1.55}
+.plan dt{font:500 10.5px/1.4 var(--f-mono);letter-spacing:.1em;color:var(--mute);margin-top:8px}
+.plan dd{margin:2px 0 0}
+.pfig{margin:10px 0 12px}.pfig img{width:100%;display:block;border:1px solid var(--line)}.pfig figcaption{margin-top:6px}
+table.flow{min-width:720px}
+table.flow th:first-child{width:110px}
+table.flow td{font-size:13.5px;line-height:1.55}
+table.flow td.st{font-weight:700;color:var(--ink);white-space:nowrap}
+table.flow td.st small{display:block;font:500 10.5px/1.4 var(--f-mono);color:var(--mute);font-weight:400}
+.lyr{display:grid;gap:0;margin-top:14px}
+.ly{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;padding:18px 0;border-bottom:1px dashed var(--line)}
+.ly:last-child{border-bottom:0}
+@media (max-width:640px){.ly{grid-template-columns:1fr;gap:8px}}
+.ly .part{display:flex;align-items:baseline;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.ly .part b{font:500 11px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.seek{font:500 11px/1 var(--f-mono);letter-spacing:.06em;color:var(--pink);background:none;border:1px solid var(--pink);padding:5px 7px;cursor:pointer}
+.seek:hover{background:var(--pink);color:var(--stage)}
+.ly .lines{font:500 17px/1.75 var(--f-body)}
+.ly .lines i{font-style:normal;color:var(--pink);font-weight:700}
+.ly .lines small{display:block;font:500 11px/1.5 var(--f-mono);color:var(--mute);margin-top:4px}
+.ly .mean{font-size:14.5px;line-height:1.7}
+.ly .mean p{margin:0 0 8px}
+.dbl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:12px 0 6px}
+.dbl div{background:var(--panel);padding:14px 16px;min-width:0}
+.dbl .v{font:700 22px/1.2 var(--f-disp);color:var(--pink);margin-bottom:4px}
+@media (max-width:560px){.dbl{grid-template-columns:1fr}}
+footer{margin-top:60px;color:var(--mute);font-size:13px}
+a{color:var(--ink);text-decoration-color:var(--pink);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<style>
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 8px}
+@media (max-width:640px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.strip figure{margin:0;min-width:0}.strip img{width:100%;display:block;border:1px solid var(--line)}
+.strip figcaption{font:500 11px/1.4 var(--f-mono);color:var(--mute);margin-top:4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+@media (max-width:720px){.two{grid-template-columns:1fr}}
+.ladder{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin:14px 0}
+.ladder div{background:var(--panel);padding:14px 18px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px}
+.ladder b{font:700 22px/1.2 var(--f-disp);color:var(--pink)}
+.ladder p{margin:0;font-size:14.5px}
+@media (max-width:520px){.ladder div{grid-template-columns:1fr;gap:4px}}
+</style>
+<div class="wrap">
+
+  <div class="lbl"><b>BLINGONE</b> × 서울 글로우 소사이어티 크리스마스 마켓 · 콘텐츠 기획 · 2026-11-30</div>
+  <div class="hero">
+    <div>
+      <h1>귤 파는<br><span>아이돌</span></h1>
+      <p class="lead">12월 23일과 24일, 성수 S팩토리 3층 크리스마스 마켓에서 블링원 다섯 멤버가 귤가게 사장님이 됩니다. 이틀 동안 무엇을 찍고, 그 영상이 어떻게 퍼지고, 보는 사람이 어떻게 블링원에 참여하게 되는지 정리했습니다.</p>
+    </div>
+    <figure style="margin:0"><img src="assets/booth.jpg" alt="Blingone FARM 귤가게 간판을 단 흰 텐트 부스. 귤 상자와 귤망이 진열되어 있고 멤버 사진 배너가 걸려 있음"><figcaption class="note" style="margin-top:8px">블링원 귤가게 부스 합성 시안</figcaption></figure>
+  </div>
+
+  <div class="facts">
+    <div><div class="lbl">일정</div><div class="v">12.23–24</div></div>
+    <div><div class="lbl">장소</div><div class="v">S팩토리 3F</div></div>
+    <div><div class="lbl">초청 해외 인플루언서</div><div class="v">약 200명</div></div>
+    <div><div class="lbl">숏폼</div><div class="v">4편</div></div>
+    <div><div class="lbl">롱폼</div><div class="v">허미노 × 2편</div></div>
+  </div>
+  <p class="note">인플루언서 수는 주최 측 초청 계획 기준입니다.</p>
+
+  <section>
+    <div class="lbl"><b>01</b> · 목표</div>
+    <h2>팔러 가는 게 아니라, 보여 주러 갑니다</h2>
+    <p>이번 마켓은 바이어 행사가 아니라서 블링원에게는 판매보다 홍보가 목적입니다. 그래서 귤을 골랐습니다. 크리스마스 마켓에서 아이돌이 귤을 판다는 장면 자체가 신선해서 이야깃거리가 되고, 방문객은 귤 하나를 손에 들고 돌아갑니다.</p>
+    <div class="why">
+      <div><div class="n">1차</div><p><b>인플루언서 사진.</b> 현장에 오는 해외 인플루언서들이 멤버와 사진을 찍어 각자 인스타그램에 올립니다. 블링원을 처음 보는 해외 시청자에게 닿는 가장 빠른 길입니다.</p></div>
+      <div><div class="n">2차</div><p><b>귤 파는 블링원 콘텐츠.</b> 멤버들이 귤 상자를 나르고, 외치고, 파는 모습을 숏폼과 롱폼으로 찍어 블링원 채널에 이틀 내내, 그리고 행사 뒤에도 이어서 올립니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="lbl"><b>02</b> · 1차 · 인플루언서 사진 동선</div>
+    <h2>3층에 올라오면 귤가게를 지나가게</h2>
+    <ol>
+      <li><b>귤가게 앞을 사진 찍는 자리로 정합니다.</b> 3층 입구에서 마켓으로 들어가는 길목에 두어, 인플루언서가 따로 찾지 않아도 지나가게 합니다.</li>
+      <li><b>멤버는 시간대별로 2~3명씩 섭니다.</b> 이틀 동안 다섯 명이 돌아가며 서서, 언제 와도 멤버를 만날 수 있게 합니다. 인플루언서가 몰리는 시간대는 주최 측과 맞춥니다.</li>
+      <li><b>사진 한 장에 귤과 블링원 이름이 같이 나오게 합니다.</b> 멤버가 귤 바구니를 들고, 뒤에는 간판이 보이도록 찍는 자리를 바닥에 표시합니다.</li>
+      <li><b>찍고 나면 귤 하나를 손에 쥐여 줍니다.</b> 귤을 든 인증샷이 한 번 더 올라가고, 해시태그와 계정 태그도 이때 알려 줍니다.</li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="lbl"><b>03</b> · 2차 · 숏폼 4편</div>
+    <h2>시장 사장님이 된 아이돌</h2>
+    <p>모두 10~15초 세로 영상입니다. 첫 편은 스케치까지 나와 촬영을 준비하고 있고, 나머지 세 편은 장면 순서까지 짜 둔 단계입니다.</p>
+
+    <div class="idea">
+      <span class="tag">촬영 준비 중</span><span class="tag">10초 · 다섯 명</span>
+      <h3>① 개시! · 한국인 특징 시장 사장님 편</h3>
+      <p>다섯 명이 첫 손님에게 받은 천 원을 물건에 쓱쓱 문지르며 차례로 돌립니다. 첫 손님 돈을 물건에 문지르면 장사가 잘된다는 한국 시장의 '개시' 풍습입니다. 그러다 정작 손님에게 귤은 안 주고 또 인사합니다.</p>
+      <div class="two" style="margin-top:12px">
+        <figure class="feature" style="margin:0 auto;max-width:300px"><video src="assets/gaesi.mp4" poster="assets/gaesi_poster.jpg" controls playsinline preload="none" aria-label="개시 편 스케치 견본 영상"></video><figcaption class="note" style="margin-top:6px">스케치 견본 영상 (AI 시안, 실제 촬영은 멤버 본인)</figcaption></figure>
+        <div class="tw"><table class="flow" style="min-width:0"><thead><tr><th>컷</th><th>장면</th><th>대사 · 자막</th></tr></thead><tbody>
+          <tr><td class="st">1<small>1.5초</small></td><td>매대 뒤 다섯 명, 손님 손이 들어오자 동시에 인사</td><td>메리 크리스마스!</td></tr>
+          <tr><td class="st">2<small>2.5초</small></td><td>케시가 천 원을 받아 귤 바구니에 쓱쓱</td><td>개시! · 첫 손님 돈은 일단 물건에 문지른다</td></tr>
+          <tr><td class="st">3<small>2.5초</small></td><td>지폐가 카트리나, 라니, 엘리, 클로이로 넘어가며 점점 빨라짐</td><td>개시 전염 중</td></tr>
+          <tr><td class="st">4<small>1.5초</small></td><td>클로이가 지폐를 전대에 넣고 다섯 명이 렌즈를 봄. 손님 손은 빈손</td><td>손님: …귤은요?</td></tr>
+          <tr><td class="st">5<small>2초</small></td><td>귤은 끝까지 안 주고 다시 인사</td><td>메리 크리스마스! · 다음 편 예고</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="strip">
+        <figure><img src="assets/gaesi_1.jpg" alt="컷1 인사" loading="lazy"><figcaption>CUT 1</figcaption></figure>
+        <figure><img src="assets/gaesi_2.jpg" alt="컷2 천 원 받기" loading="lazy"><figcaption>CUT 2</figcaption></figure>
+        <figure><img src="assets/gaesi_3.jpg" alt="컷3 귤 바구니에 문지르기" loading="lazy"><figcaption>CUT 3</figcaption></figure>
+        <figure><img src="assets/gaesi_4.jpg" alt="컷4 전대에 넣기" loading="lazy"><figcaption>CUT 4</figcaption></figure>
+        <figure><img src="assets/gaesi_5.jpg" alt="컷5 다시 인사" loading="lazy"><figcaption>CUT 5</figcaption></figure>
+      </div>
+      <p class="note">스케치는 장면을 보여 드리기 위한 AI 시안입니다. 의상과 소품은 현장 기준으로 바뀝니다.</p>
+    </div>
+
+    <div class="ideas" style="margin-top:14px">
+      <div class="idea"><span class="tag">장면 구성</span><span class="tag">15초 · 손만 나옴</span><h3>② 귤송 챌린지 '톡·쓱·똑·냠'</h3><p>위에서 내려다보는 화면에 귤색 니트 소매 끝 손만 나옵니다. 케시가 귤을 <b>톡</b> 두드리고, 카트리나가 껍질을 <b>쓱</b> 벗겨 꽃 모양으로 펼치고, 라니가 한 조각을 <b>똑</b> 떼고, 엘리가 <b>냠</b> 먹습니다. 마지막은 블링원 화장품 뚜껑을 딸깍 닫는 장면입니다. 귤송 '까먹지 마' 챌린지의 첫 시범 영상이 됩니다.</p></div>
+      <div class="idea"><span class="tag">장면 구성</span><span class="tag">10초 · 네 명</span><h3>③ 벌칙 · 귤 못 까면 목도리</h3><p>네 명이 동시에 귤껍질을 한 번에 까는 대결을 합니다. 껍질이 끊긴 멤버는 주황 귤껍질 목도리를 두르고 통로로 나가 10분 동안 "귤 사세요~"를 외칩니다. 실제로 진 멤버가 벌칙을 받으니 결과는 촬영 날 정해집니다.</p></div>
+      <div class="idea"><span class="tag">장면 구성</span><span class="tag">10초 · 다섯 명</span><h3>④ 아이돌 현실 · 부스 근무 9시간</h3><p>마감 직전 부스 뒤에 다섯 명이 박스 위에 늘어져 있습니다. 화면 밖에서 종이 딸랑 울리면 다섯 명이 동시에 벌떡 일어나 영혼 없는 하이톤으로 "어서 오세요~ 블링블링 하세요~". 알바를 해 본 사람이면 누구나 웃는 장면입니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="lbl"><b>04</b> · 롱폼 · 허미노 × 블링원</div>
+    <h2>지면 성수에서 알바합니다</h2>
+    <p>허미노 님은 음식 하나를 1%부터 100%까지 먹어 가는 영상으로 알려진 크리에이터입니다. 블링원 팬층과 다른 시청자를 데려올 수 있어서, 마켓 전에 한 편, 마켓 당일에 한 편으로 이어지는 이야기를 짰습니다.</p>
+    <div class="ideas">
+      <div class="idea"><span class="tag">마켓 전 공개</span><h3>1편 · 귤 까기 1~100% 대결</h3><img src="assets/mino_1.jpg" alt="허미노와 멤버의 귤 까기 대결 4컷 스케치" loading="lazy"><p>허미노 님과 멤버가 단계마다 귤 까기 대결을 합니다. 맨손, 젓가락, 고무장갑, 눈 가리고, 마지막은 노래에 맞춰 15초 안에 톡·쓱·똑·냠. 마지막 판은 챌린지 실력이라 멤버가 유리합니다. 시작 전에 벌칙을 걸어 둡니다. <b>진 사람은 12월 23일 성수 귤가게에서 귤껍질 목도리를 두르고 하루 알바.</b></p></div>
+      <div class="idea"><span class="tag">12/23 성수 현장</span><h3>2편 · 벌칙, 귤껍질 목도리 알바</h3><img src="assets/mino_3.jpg" alt="귤껍질 목도리를 두르고 귤가게에서 알바하는 스케치" loading="lazy"><p>진 사람이 1편에서 깐 귤껍질로 엮은 목도리를 두르고 블링원 귤가게에서 알바를 합니다. 손님이 귤 한 망을 살 때마다 멤버가 목도리에 껍질을 하나씩 더 엮어서, 마감 때쯤엔 목도리가 바닥에 끌립니다. 1편을 본 사람이 성수로 찾아올 이유가 됩니다.</p></div>
+    </div>
+    <p class="note">스케치는 그림체 시안이며 실제 인물의 얼굴을 그린 것이 아닙니다. 허미노 님 섭외는 월드케이팝센터와 함께 진행합니다.</p>
+  </section>
+
+  <section>
+    <div class="lbl"><b>05</b> · 현장 이벤트</div>
+    <h2>지나가던 사람도 한 번은 참여하게</h2>
+    <div class="ideas">
+      <div class="idea"><h3>귤 까먹기 대회</h3><p>먹방 크리에이터와 멤버, 방문객이 함께 겨룹니다. 시간을 정해 무대에서 열고, 시작 신호와 배경음악은 귤송 '까먹지 마'로 합니다.</p></div>
+      <div class="idea"><h3>방문객 화장품 경품</h3><p>참여한 방문객에게 블링원 작은 화장품을 하나씩 줍니다. 귤을 사러 왔다가 블링원 화장품을 처음 만나는 순간입니다.</p></div>
+      <div class="idea"><h3>블링원이 건네는 귤</h3><p>멤버가 방문객에게 귤을 직접 건네는 장면을 사진과 영상으로 남깁니다. 귤에는 블링원 이름이 붙은 귤망과 택을 씌워, 집에 가서도 이름이 남게 합니다.</p></div>
+    </div>
+    <p class="note">세 가지 모두 12월 1일 먹방 크리에이터 미팅 뒤에 진행 방식과 수량을 정합니다.</p>
+  </section>
+
+  <section>
+    <div class="lbl"><b>06</b> · 어떻게 퍼지나</div>
+    <h2>세 갈래로 동시에 퍼집니다</h2>
+    <div class="why">
+      <div><div class="n">해외</div><p>약 200명의 해외 인플루언서가 각자 계정에 블링원과 찍은 사진을 올립니다. 블링원 채널을 모르는 해외 시청자에게 하루 만에 닿습니다.</p></div>
+      <div><div class="n">밈</div><p>'한국인 특징', '아이돌 현실', '벌칙'은 이미 사람들이 따라 하고 패러디하는 형식입니다. 귤 까기와 귤송 챌린지는 집에서 귤 하나만 있으면 누구나 따라 할 수 있습니다.</p></div>
+      <div><div class="n">이야기</div><p>허미노 1편이 "12월 23일 성수에서 벌칙"을 예고하고, 2편이 그 약속을 지킵니다. 영상을 본 사람이 현장에 오고, 현장에 온 사람이 다시 영상을 찍어 올립니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="lbl"><b>07</b> · 왜 재밌나</div>
+    <h2>무대 밖의 블링원을 보는 재미</h2>
+    <ul>
+      <li><b>반전.</b> 무대에서 춤추던 아이돌이 앞치마를 두르고 귤을 팝니다. 반짝이는 무대보다 서툰 장사가 더 친근하게 다가옵니다.</li>
+      <li><b>한국 체험.</b> 개시, 귤 까먹는 겨울 같은 한국 풍습은 해외 시청자에게 그 자체로 신기한 볼거리입니다.</li>
+      <li><b>진짜 승부.</b> 귤 까기 대결과 벌칙은 대본이 아니라 실제로 지는 사람이 벌칙을 받습니다. 누가 질지 궁금해서 끝까지 봅니다.</li>
+      <li><b>공감.</b> 9시간 부스 근무 끝에 녹초가 된 모습은 알바해 본 사람이면 누구나 웃는 장면입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="lbl"><b>08</b> · 참여가 팬덤이 되는 길</div>
+    <h2>블링원에 참여한다는 건, 팬이 된다는 것</h2>
+    <p>보기만 하는 사람은 시청자이고, 한 번이라도 직접 해 본 사람은 팬이 됩니다. 이번 마켓은 사람들이 블링원에 한 단계씩 더 들어오도록 짰습니다.</p>
+    <div class="ladder">
+      <div><b>본다</b><p>인플루언서 사진과 숏폼으로 블링원을 처음 봅니다.</p></div>
+      <div><b>찾아온다</b><p>허미노 벌칙 예고와 귤가게 소식을 보고 성수로 옵니다.</p></div>
+      <div><b>받는다</b><p>멤버에게 귤을 받고 사진을 찍고, 화장품 경품과 포토카드를 손에 쥡니다. 포토카드 뒷면 QR을 찍으면 멤버의 크리스마스 영상 메시지가 나옵니다.</p></div>
+      <div><b>따라 한다</b><p>집에 가서 귤 까기 챌린지를 찍어 올립니다. 이때부터는 블링원 이야기를 직접 퍼뜨리는 사람이 됩니다.</p></div>
+      <div><b>함께한다</b><p>다음 편 예고, 다음 귤 시즌 소식을 기다리고 다음 행사에 다시 옵니다. 이것이 팬덤입니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="lbl"><b>09</b> · 일정</div>
+    <h2>마켓까지 남은 3주</h2>
+    <div class="tw"><table><thead><tr><th>언제</th><th>무엇</th></tr></thead><tbody>
+      <tr><td class="k">12/1</td><td>먹방 크리에이터 미팅, 현장 이벤트 방식 정하기</td></tr>
+      <tr><td class="k">12월 첫째 주</td><td>허미노 님 섭외와 1편 촬영 일정 잡기</td></tr>
+      <tr><td class="k">12월 주말</td><td>숏폼 연습 촬영, 귤 까기와 챌린지 동작 맞추기</td></tr>
+      <tr><td class="k">12/18까지</td><td>멤버별 크리스마스 영상 메시지 촬영 (포토카드 QR용)</td></tr>
+      <tr><td class="k">12/22</td><td>부스와 포토존 설치</td></tr>
+      <tr><td class="k">12/23–24</td><td>마켓 당일 · 인플루언서 사진, 숏폼 4편, 허미노 2편 현장 촬영</td></tr>
+      <tr><td class="k">12/25 이후</td><td>현장 영상 순차 공개, 귤송 챌린지 이어 가기</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section>
+    <div class="lbl"><b>10</b> · 함께 정할 것</div>
+    <h2>월드케이팝센터께 부탁드리는 것</h2>
+    <ol class="todo">
+      <li>멤버 다섯 명의 12월 주말 연습 촬영 가능한 날짜</li>
+      <li>허미노 님 섭외 진행 상황과 촬영 가능한 날짜</li>
+      <li>먹방 크리에이터 참석 여부와 현장 이벤트에 함께할 시간</li>
+      <li>경품으로 쓸 블링원 화장품 종류와 수량</li>
+    </ol>
+  </section>
+
+  <footer>기획 · 아루가 김현우 · 2026-11-30<br>이 페이지의 스케치와 견본 영상은 기획을 설명하기 위한 시안입니다.</footer>
+</div>
+</body></html>
